@@ -1,9 +1,9 @@
 {
   "source": "kitco",
-  "updated_at": "2026-12-23T01:54:31.278605+00:00",
+  "updated_at": "2026-12-23T08:09:31.299591+00:00",
   "prices": {
-    "platinum": 1312.0,
-    "palladium": 894.0,
+    "platinum": 1305.0,
+    "palladium": 891.0,
     "rhodium": 8000.0
   }
 }
